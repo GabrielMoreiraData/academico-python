@@ -1,0 +1,10 @@
+def filtrar_multiplos(numeros, fator):
+    for vet[i] in range(1, 6):
+        if i % fator == 0:
+            return numeros
+
+
+vet = [1, 2, 3, 4, 5, 6, 7]
+
+filtrar_multiplos(vet, 2)
+    

@@ -1,0 +1,56 @@
+Explicação Linha por Linha
+
+Linha 1: my_list = [8, 10, 6, 2, 4] define a lista inicial de números que precisam ser ordenados.   
+
+
+Linha 2: swapped = True cria uma variável de controle para sinalizar 
+se houve alguma troca. Ela começa como True (Verdadeira) apenas para garantir que o programa 
+entre no loop while logo abaixo pela primeira vez.   
+
+
+Linha 4: while swapped: inicia um loop que continuará rodando enquanto a variável swapped 
+for igual a True. Ou seja, enquanto a lista ainda precisar de ajustes, o loop continua.   
+
+
+Linha 5: swapped = False assume que, ao iniciar uma 
+nova varredura na lista, ela já está ordenada. Se o código abaixo não encontrar nenhum número fora do lugar, 
+essa variável continuará False e o loop while terminará.   
+
+
+Linha 6: for i in range(len(my_list) - 1): inicia um loop for que percorrerá os índices (posições) da 
+lista. (A explicação detalhada dessa linha está no tópico abaixo).   
+
+
+Linha 7: if my_list[i] > my_list[i + 1]: compara o 
+número atual da iteração com o seu vizinho imediatamente à direita. Se o número atual for maior, significa 
+que eles estão fora de ordem.   
+
+
+Linha 8: swapped = True indica que uma troca precisou ser feita nesta rodada. 
+Isso avisa ao while que ele terá que repetir todo o processo de verificação ao final desta etapa.   
+
+Linha 9: my_list[i], my_list[i + 1] = my_list[i + 1], my_list[i] é a linha que efetivamente inverte a 
+posição dos dois elementos, colocando o menor valor à esquerda e o maior à direita.   
+
+Linha 11: print(my_list) exibe no terminal a lista completamente ordenada após o loop 
+while ser encerrado.   
+
+Por que usar - 1 no len(my_list) - 1?O - 1 é fundamental para evitar 
+que o seu programa sofra um erro chamado IndexError (tentar acessar uma posição que não existe 
+na lista).Veja o passo a passo da lógica:A nossa my_list tem 5 elementos. 
+
+
+Logo, len(my_list) é igual a 5.   Os índices no Python começam do 0. Portanto, 
+as posições válidas dessa lista são 0, 1, 2, 3 e 4.Na linha 7, o código compara 
+o índice atual [i] com o próximo índice [i + 1].   
+
+Se o loop for fosse até o final da lista 
+(ou seja, se o i chegasse a valer 4), o programa tentaria comparar o my_list[4] com o my_list[4 + 1].
+Ele tentaria acessar o my_list[5], mas o índice 5 não existe, o que travaria (quebraria) o programa 
+imediatamente.Ao usar len(my_list) - 1 (que resulta em 4), 
+
+dizemos ao loop for para parar no penúltimo elemento 
+(índice 3). 
+
+Dessa forma, a última comparação feita será entre my_list[3] e my_list[4], cobrindo toda a lista de 
+forma segura e sem ultrapassar os limites de tamanho dela.

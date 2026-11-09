@@ -1,0 +1,22 @@
+Imagine que você precisa reorganizar os elementos de uma lista, ou seja, 
+inverter a ordem dos elementos: o primeiro e o quinto, bem como o 
+segundo e o quarto elementos serão trocados. O terceiro permanecerá intocado.
+
+Pergunta: como você pode trocar os valores de duas variáveis?
+
+Confira o trecho:
+
+variable_1 = 1
+variable_2 = 2
+ 
+variable_2 = variable_1
+variable_1 = variable_2
+
+
+O Python oferece uma maneira mais conveniente de fazer a troca - dê uma olhada:
+
+variable_1 = 1
+variable_2 = 2
+ 
+variable_1, variable_2 = variable_2, variable_1
+ 

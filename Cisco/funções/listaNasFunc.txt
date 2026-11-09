@@ -1,0 +1,14 @@
+Uma função como esta aqui:
+
+def list_sum(lst):
+    s = 0
+ 
+    for elem in lst:
+        s += elem
+ 
+    return s
+ 
+e invocados da seguinte forma:
+
+
+print(list_sum([5, 4, 3]))

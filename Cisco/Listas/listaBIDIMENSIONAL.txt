@@ -1,0 +1,6 @@
+Nota:
+
+a parte interna do loop cria uma linha que consiste em oito elementos (cada um deles igual a EMPTY)
+e a anexa à lista ao board; 
+a parte externa a repete oito vezes;
+no total, a lista board compõe-se de 64 elementos (todos iguais a EMPTY)

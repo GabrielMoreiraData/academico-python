@@ -1,0 +1,6 @@
+Você precisa defini-la. A palavra define é significativa aqui.
+
+É assim que a definição mais simples de função se parece:
+
+def function_name():
+    function_body

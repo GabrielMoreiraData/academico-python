@@ -1,0 +1,18 @@
+o segundo argumento do range() deve ser maior que o primeiro.
+
+
+for i in range(2, 8, 3):
+  print("O valor de i é atualmente", i)
+
+ O comando range(2, 8, 3) tem três informações (argumentos):
+
+O início (2): Onde a contagem começa.
+
+O limite (8): Até onde a contagem pode ir (mas sem incluir o próprio 8).
+
+O passo (3): O salto de quanto em quanto o número vai crescer.
+
+A conclusão do texto: Por que o número 8 é descartado e não aparece no resultado final.
+ Porque a regra do range diz que o número 
+limite (o 8) nunca é incluído na sequência. 
+Como o número chegou a 8 (ou passou dele), a contagem para imediatamente.

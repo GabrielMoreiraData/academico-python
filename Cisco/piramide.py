@@ -1,0 +1,11 @@
+blocks = int(input("Digite o número de blocos: "))
+
+height = 0
+blocks_needed = 1
+
+while blocks >= blocks_needed:
+    blocks -= blocks_needed
+    height += 1
+    blocks_needed += 1
+
+print("A altura da pirâmide é:", height)

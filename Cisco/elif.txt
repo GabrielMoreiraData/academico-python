@@ -1,0 +1,19 @@
+elif é usado para verificar mais de uma condição e 
+parar quando a primeira declaração verdadeira é encontrada.
+
+if the_weather_is_good:
+    go_for_a_walk()
+elif tickets_are_available:
+    go_to_the_theater()
+elif table_is_available:
+    go_for_lunch()
+else:
+    play_chess_at_home()
+
+    Alguma atenção adicional deve ser prestada neste caso:
+
+ -- você não deve usar else sem preceder if;
+ -- else é sempre o último ramo da cascata, independentemente de você ter usado elif ou não;
+ -- else é uma parte opcional da cascata e pode ser omitida;
+ -- se houver uma else na cascata, apenas uma de todas as ramificações será executada;
+ -- se não houver a ramificação else, é possível que nenhuma das outras ramificações sejam executadas;

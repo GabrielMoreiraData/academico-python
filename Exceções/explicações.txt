@@ -1,0 +1,9 @@
+
+Try:
+começando com a palavra-chave **try** - este é o
+lugar onde você coloca o código que você suspeita 
+ser arriscado e pode ser encerrado em caso de erro
+
+Exept:
+a parte do código que começa com a palavra-chave 
+except é projetada para lidar com a exceção;
